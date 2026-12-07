@@ -1,8 +1,8 @@
 # 🧭 Parcours Data Engineer — reprise de niveau
 
-Objectif : reprendre de solides bases en **SQL, Python et Git**, puis monter vers la **data engineering**, pour préparer l'entrée en **Mastère Expert en ingénierie de données massives et IA** (alternance).
+Objectif : reprendre de solides bases en **SQL et Git**, apprendre **Python**, puis monter vers la **data engineering**, pour préparer l'entrée en **Mastère Expert en ingénierie de données massives et IA** (alternance).
 
-Point de départ : titre CDA (Bac+3, niveau 6 RNCP).
+Point de départ : BTS SIO (C#), CDA (Angular, Spring Boot).
 
 ---
 

@@ -2,6 +2,7 @@ import java.io.IOException;
 import java.math.BigDecimal;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
@@ -15,6 +16,7 @@ public class Exercice1 {
 
         Path chemin = Path.of("ventes.csv");
         Map<String, BigDecimal> produitCA = new HashMap<>();
+        List<Map.Entry<String, BigDecimal>> classement = new ArrayList<>();
 
         try {
             List<String> lignes = Files.readAllLines(chemin);
@@ -47,13 +49,16 @@ public class Exercice1 {
                 
             }
 
+            classement.addAll(produitCA.entrySet());
+            classement.sort((a, b) -> b.getValue().compareTo(a.getValue()));
+
         } catch (IOException e) {
             System.out.println(e);
         }
 
-        System.out.println(
-                    produitCA
-                );
+        for(Map.Entry<String, BigDecimal> produitTotal : classement){
+            System.out.println(produitTotal.getKey() + " : " + produitTotal.getValue());
+        }
         
     }
 

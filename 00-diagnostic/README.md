@@ -46,7 +46,7 @@ Dans `reponses.md`, avec mes propres mots, sans rien chercher :
 
 | Partie | ✅ Seul | 📖 Avec la doc | ❌ Bloqué |
 |--------|--------|---------------|----------|
-| Exercice 1 | | | |
+| Exercice 1 | 📖 | 📖 | 📖 |
 | Exercice 2 | | | |
 | Exercice 3 | | | |
 | Questions | | | |

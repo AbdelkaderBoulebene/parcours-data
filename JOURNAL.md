@@ -54,3 +54,23 @@ MODÈLE À COPIER (invisible sur GitHub)
   - Une `Map` ne se trie pas : on passe par une liste de paires (`entrySet()`), triée avec une lambda et `compareTo`.
   - Certaines méthodes modifient l'objet (`sort`, `remove`, `put`, qui renvoient souvent `void`), d'autres renvoient une nouvelle valeur (`toUpperCase`, `add`) qu'il faut récupérer.
 - **Suite :** remplir le bilan du diagnostic, puis l'exercice 2 (SQL).
+
+
+### 2026-12-12 · Démarrage de l'étape 01 (freeCodeCamp)
+**Technologies :** Git, GitHub Codespaces, freeCodeCamp, CodeRoad
+**Durée :** 1 h 15
+
+- **Objectif :** démarrer la certification freeCodeCamp *Relational Databases* et mettre en place l'environnement de travail.
+- **Réalisé :**
+  - Création d'une branche dédiée à l'étape 01, à partir de `main`.
+  - Module « Éditeurs de code » terminé (5/5), soit 5 étapes sur 64 de la certification.
+  - Configuration de GitHub Codespaces : génération du jeton freeCodeCamp et ajout du secret `CODEROAD_WEBHOOK_TOKEN` dans GitHub, pour que ma progression soit enregistrée.
+  - Lancement du premier atelier, *Learn Bash by Building a Boilerplate*.
+- **Difficultés et résolution :**
+  - Le Codespace avait chargé le mauvais tutoriel (un projet Node.js au lieu de Bash). Je l'ai repéré grâce aux fichiers du projet (`package.json`, `server.js`). J'ai supprimé le Codespace, en ai recréé un propre, puis chargé le bon tutoriel en collant l'URL du `tutorial.json` dans CodeRoad.
+  - Le cours est en anglais : j'utilise la traduction pour les leçons sur le site, et je lis directement en anglais dans CodeRoad.
+- **À retenir :**
+  - Une nouvelle branche se crée toujours à partir de `main`, la branche de référence.
+  - Un secret (jeton, mot de passe) ne se met jamais dans un fichier ni dans un commit : on le range dans un gestionnaire de secrets, comme les secrets Codespaces de GitHub.
+  - Pour les ateliers, deux options : Codespaces (rien à installer, mais un quota d'heures) ou une installation locale avec Docker.
+- **Suite :** continuer l'atelier *Learn Bash by Building a Boilerplate*. Exercice 2 du diagnostic (SQL) reporté : à faire plus tard comme bilan.

@@ -74,3 +74,25 @@ MODÈLE À COPIER (invisible sur GitHub)
   - Un secret (jeton, mot de passe) ne se met jamais dans un fichier ni dans un commit : on le range dans un gestionnaire de secrets, comme les secrets Codespaces de GitHub.
   - Pour les ateliers, deux options : Codespaces (rien à installer, mais un quota d'heures) ou une installation locale avec Docker.
 - **Suite :** continuer l'atelier *Learn Bash by Building a Boilerplate*. Exercice 2 du diagnostic (SQL) reporté : à faire plus tard comme bilan.
+
+### 2026-12-14 · Atelier Bash : Build a Boilerplate
+**Technologies :** Bash, GitHub Codespaces, CodeRoad
+**Durée :** 1 h 50
+
+- **Objectif :** terminer le premier atelier de la certification, *Learn Bash by Building a Boilerplate*.
+- **Réalisé :**
+  - Atelier terminé (166 étapes) et validé sur freeCodeCamp : 11 étapes sur 64 de la certification.
+  - Construction de l'arborescence d'un modèle de site web, uniquement en ligne de commande : création, copie, déplacement, renommage et suppression de fichiers et de dossiers.
+- **Difficultés et résolution :**
+  - Le cours est en anglais dans CodeRoad : j'ai utilisé une traduction française des consignes, ouverte à côté.
+  - Certaines consignes ne se validaient pas tout de suite : il faut bien être dans le bon dossier (vérifier le prompt) et, avec `more`, aller jusqu'au bout du fichier.
+- **À retenir :**
+  - Se repérer : `pwd` (où suis-je ?), `ls` (que contient ce dossier ?), avec `-l` pour le détail et `-a` pour voir aussi les fichiers cachés.
+  - Se déplacer : `cd dossier`, `cd ..` pour remonter d'un niveau, `cd ../..` pour deux niveaux. `.` désigne le dossier courant.
+  - Lire et afficher : `more fichier`, `echo texte`, `echo texte >> fichier` pour écrire à la fin d'un fichier, `clear` pour vider le terminal.
+  - Créer : `mkdir dossier`, `touch fichier`.
+  - Copier, déplacer, renommer : `cp source destination`, `mv` qui sert à la fois à déplacer et à renommer.
+  - Supprimer : `rm fichier`, `rmdir dossier` (seulement s'il est vide), `rm -r dossier` pour un dossier et tout son contenu. Attention : pas de corbeille, c'est définitif.
+  - Chercher : `find` affiche l'arborescence, `find -name nom` cherche un fichier ou un dossier.
+  - Presque toutes les commandes ont une option `--help` qui explique ce qu'elles savent faire.
+- **Suite :** révision des commandes Bash, puis le quiz (18 bonnes réponses sur 20 pour le valider).

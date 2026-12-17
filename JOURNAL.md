@@ -96,3 +96,13 @@ MODÈLE À COPIER (invisible sur GitHub)
   - Chercher : `find` affiche l'arborescence, `find -name nom` cherche un fichier ou un dossier.
   - Presque toutes les commandes ont une option `--help` qui explique ce qu'elles savent faire.
 - **Suite :** révision des commandes Bash, puis le quiz (18 bonnes réponses sur 20 pour le valider).
+
+
+### 2026-12-17 · Révision et quiz Bash
+**Technologies :** Bash
+**Durée :** 20 min
+
+- **Objectif :** terminer le module « Bash Fundamentals ».
+- **Réalisé :** révision des commandes Bash, puis quiz réussi avec 20 bonnes réponses sur 20. Module terminé (8/8), soit 13 étapes sur 64 de la certification.
+- **À retenir :** les commandes vues dans l'atelier *Build a Boilerplate* sont acquises : je les ai retrouvées sans aide pendant le quiz.
+- **Suite :** module « SQL and PostgreSQL ».

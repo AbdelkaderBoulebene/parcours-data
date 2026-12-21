@@ -106,3 +106,23 @@ MODÈLE À COPIER (invisible sur GitHub)
 - **Réalisé :** révision des commandes Bash, puis quiz réussi avec 20 bonnes réponses sur 20. Module terminé (8/8), soit 13 étapes sur 64 de la certification.
 - **À retenir :** les commandes vues dans l'atelier *Build a Boilerplate* sont acquises : je les ai retrouvées sans aide pendant le quiz.
 - **Suite :** module « SQL and PostgreSQL ».
+
+### 2026-12-18 → 2026-12-21 · Théorie SQL et PostgreSQL
+**Technologies :** SQL, PostgreSQL, psql, pgAdmin
+**Durée :** 1 h 25 (2 séances)
+
+- **Objectif :** suivre la partie théorie du module « SQL et PostgreSQL ».
+- **Réalisé :**
+  - Les 8 leçons de théorie validées : 21 étapes sur 64 de la certification.
+  - Mise en pratique sur mon PostgreSQL local, avec le PSQL Tool de pgAdmin : création d'une base, d'une table `dogs`, et insertion de données.
+- **Difficultés et résolution :**
+  - `psql` n'était pas reconnu dans PowerShell : PostgreSQL n'est pas dans le PATH. J'ai utilisé le PSQL Tool de pgAdmin à la place.
+  - J'avais laissé les chevrons `< >` dans la commande : ils indiquent seulement où mettre ses valeurs dans la documentation.
+  - Une commande sans `;` s'enchaînait avec la suivante : le prompt `-#` signifie que psql attend la suite.
+  - Ma table avait été créée dans la base `postgres` au lieu de `freecodecamp` : il faut toujours regarder le prompt.
+- **À retenir :**
+  - Les commandes SQL se terminent par `;`. Les commandes psql (`\l`, `\c`, `\dt`, `\d`, `\r`) n'en ont pas besoin.
+  - Les utilisateurs PostgreSQL s'appellent des rôles. Le mien est `postgres`.
+  - PostgreSQL met les noms en minuscules : on écrit en snake_case.
+  - `CREATE DATABASE`, `CREATE TABLE`, `INSERT INTO … VALUES …`, `DROP TABLE`, `DROP DATABASE`.
+- **Suite :** l'atelier « Créer une base de données de personnages de jeux vidéo ».
